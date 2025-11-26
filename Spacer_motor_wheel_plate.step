@@ -6,7 +6,7 @@ HEADER;
 /* OPTION: using custom renumber hook */
 
 FILE_DESCRIPTION(
-/* description */ ('STEP AP242',
+/* description */ ('STEP AP242 Edition 2',
 'CAx-IF Rec.Pracs.---Representation and Presentation of Product Manufa
 cturing Information (PMI)---4.0---2014-10-13',
 'CAx-IF Rec.Pracs.---3D Tessellated Geometry---0.4---2014-09-14','2;1',
@@ -14,15 +14,15 @@ cturing Information (PMI)---4.0---2014-10-13',
 /* implementation_level */ '2;1');
 
 FILE_NAME(
-/* name */ '691e6f6137321b193ed4d214',
-/* time_stamp */ '2025-11-20T01:31:13Z',
+/* name */ '6927148947e13dae3510e572',
+/* time_stamp */ '2025-11-26T14:54:01Z',
 /* author */ (''),
 /* organization */ (''),
 /* preprocessor_version */ 'ST-DEVELOPER v20',
-/* originating_system */ 'ONSHAPE BY PTC INC, 1.206',
+/* originating_system */ 'ONSHAPE BY PTC INC, 1.207',
 /* authorisation */ '  ');
 
-FILE_SCHEMA (('AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 1 1 4 }'));
+FILE_SCHEMA (('AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 3 1 4 }'));
 ENDSEC;
 
 DATA;
@@ -480,7 +480,7 @@ SI_UNIT($,.METRE.)
 #438=PRODUCT_CATEGORY('','');
 #439=PRODUCT_CONTEXT('',#441,'mechanical');
 #440=APPLICATION_PROTOCOL_DEFINITION('international standard',
-'ap242_managed_model_based_3d_engineering',2011,#441);
+'ap242_managed_model_based_3d_engineering',2020,#441);
 #441=APPLICATION_CONTEXT('managed model based 3d engineering');
 ENDSEC;
 END-ISO-10303-21;
