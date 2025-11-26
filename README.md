@@ -6,6 +6,8 @@
 | Spacer_board_small.step (base plate) |  2 |
 | Spacer_board_big.step (base plate)|  2 |
 | new_wheel_holder_folded_triangle.step|1|
+| Spacer_motor_wheel_plate.step | 4 |
+|||
 
 
 11/19/2025
