@@ -9,9 +9,6 @@
 | Spacer_motor_wheel_plate.step | 4 |
 |||
 
-Files are not updated do to errors on Onshape. 11/25/25
-
-
 11/19/2025
 | Filename | Print Count | 
 |----------|--------|
