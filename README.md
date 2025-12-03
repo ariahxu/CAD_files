@@ -5,6 +5,7 @@
 | Filename | Print Count | 
 |----------|--------|
 | Spacer_board_small.step (base plate) | 1 |
+| Spacer_board_big.step (base plate)| 1 |
 | Spacer_motor_wheel_tube_changed_1.0.step | 2 |
 |||
 
