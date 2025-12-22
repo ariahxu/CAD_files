@@ -2,11 +2,15 @@
 
 12/21/25
 
-| Filename | Print Count | 
+**Prioritize by order. Top to bottom**
+
+| Filename | Print Count |
 |----------|--------|
 | new_wheel_holder_folded_triangle_1.0| 4 |
-| new_wheel_holder_folded_triangle_2.0| 4 |
+| Board_holder| 1 |
 | Spacer_BMS| 2 |
+| Battery_holder| 1 |
+| new_wheel_holder_folded_triangle_2.0| 4 |
 |||
 
 12/13/25
